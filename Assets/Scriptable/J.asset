@@ -12,6 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c767dfdc30e49a44abf119beeec53a77, type: 3}
   m_Name: J
   m_EditorClassIdentifier: Assembly-CSharp::TetrisBlock
-  tile: {fileID: 0}
-  type: 0
-  cells: []
+  tile: {fileID: 11400000, guid: 357d80f41ee72ab48a449c2b7557797b, type: 2}
+  ghostTile: {fileID: 11400000, guid: fc6a9aab64ab6c74eb895f703ce167a3, type: 2}
+  type: 1
+  cells:
+  - {x: -1, y: 1}
+  - {x: -1, y: 0}
+  - {x: 0, y: 0}
+  - {x: 1, y: 0}

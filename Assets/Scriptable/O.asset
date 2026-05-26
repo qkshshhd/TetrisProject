@@ -12,6 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c767dfdc30e49a44abf119beeec53a77, type: 3}
   m_Name: O
   m_EditorClassIdentifier: Assembly-CSharp::TetrominoData
-  tile: {fileID: 0}
+  tile: {fileID: 11400000, guid: 89bbd2934fcf4d043a566aabeab9a678, type: 2}
+  ghostTile: {fileID: 11400000, guid: 879b6f28951c5334a877388b2d1436a7, type: 2}
   type: 3
-  cells: []
+  cells:
+  - {x: 0, y: 1}
+  - {x: 1, y: 1}
+  - {x: 0, y: 0}
+  - {x: 1, y: 0}
